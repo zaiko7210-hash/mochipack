@@ -1,0 +1,374 @@
+/* === RESET GENERAL === */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+
+/* === CUERPO GENERAL === */
+
+body {
+    background-color: #f4f6f9;
+    color: #333;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* === NAVBAR === */
+
+.barra-navegacion {
+    background-color: #fff;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.nav-contenido {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-grande {
+    font-size: 26px;
+    font-weight: 700;
+    color: #6c5ce7;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+
+/* === BOTONES DE NAVEGACIÓN === */
+
+.botones-nav {
+    display: flex;
+    gap: 15px;
+}
+
+.btn-nav {
+    text-decoration: none;
+    padding: 10px 25px;
+    border-radius: 25px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-usuario {
+    background-color: #6c5ce7;
+    color: #fff;
+}
+
+.btn-usuario:hover {
+    background-color: #5b4dd4;
+}
+
+
+/* Este estilo es para el botón "Registrarse" */
+
+.btn-admin {
+    background-color: #fff;
+    border: 2px solid #6c5ce7;
+    color: #6c5ce7;
+}
+
+.btn-admin:hover {
+    background-color: #6c5ce7;
+    color: #fff;
+}
+
+
+/* === SECCIÓN HERO === */
+
+.seccion-hero {
+    background: linear-gradient(135deg, #6c5ce7, #8b6cf0);
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+    /* Quitamos flex: 1 para que no ocupe toda la pantalla si no hay contenido */
+}
+
+.seccion-hero h1 {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.seccion-hero .subtitulo {
+    font-size: 20px;
+    opacity: 0.9;
+}
+
+.icono-hero {
+    font-size: 90px;
+    margin-bottom: 20px;
+    animation: flotar 3s ease-in-out infinite;
+}
+
+@keyframes flotar {
+    0%,
+    100% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+
+/* === SECCIÓN PRINCIPAL === */
+
+.contenedor-principal {
+    max-width: 1200px;
+    margin: -50px auto 60px;
+    /* Sube el contenido sobre el hero */
+    padding: 0 20px;
+    flex: 1;
+    /* Ocupa el espacio restante */
+    position: relative;
+    /* Para que el z-index funcione */
+    z-index: 10;
+    /* Se asegura que esté sobre el hero */
+}
+
+.seccion-descripcion {
+    background-color: #fff;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    padding: 40px;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.seccion-descripcion h2 {
+    font-size: 28px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.seccion-descripcion p {
+    font-size: 17px;
+    color: #555;
+    margin-bottom: 20px;
+    max-width: 800px;
+    /* Mejora la legibilidad */
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+/* === CARACTERÍSTICAS === */
+
+.caracteristicas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.caracteristica {
+    background-color: #f8f9fb;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease;
+}
+
+.caracteristica:hover {
+    transform: translateY(-5px);
+}
+
+.caracteristica-icono {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.caracteristica h3 {
+    font-size: 18px;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.caracteristica p {
+    color: #666;
+    font-size: 15px;
+    margin-bottom: 0;
+    /* Anula el margen de p general */
+}
+
+
+/* === SECCIÓN DE ACCESOS === */
+
+.seccion-accesos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+    gap: 35px;
+}
+
+.tarjeta-acceso {
+    background-color: #fff;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    padding: 45px 35px;
+    text-align: center;
+    transition: transform 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.tarjeta-acceso:hover {
+    transform: translateY(-10px);
+}
+
+.tarjeta-acceso.usuario {
+    border-top: 5px solid #6c5ce7;
+}
+
+.tarjeta-acceso.admin {
+    border-top: 5px solid #e74c3c;
+}
+
+.icono-acceso {
+    font-size: 70px;
+    margin-bottom: 20px;
+}
+
+.tarjeta-acceso h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.tarjeta-acceso p {
+    color: #666;
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+
+/* RECOMENDACIÓN:
+   En tu HTML, cambia:
+   <ul style="text-align: left; color: #666; ...">
+   POR:
+   <ul class="lista-acceso">
+   
+   Así tomará los estilos de viñetas de colores.
+*/
+
+.lista-acceso {
+    list-style: none;
+    text-align: left;
+    margin: 20px auto;
+    color: #555;
+    font-size: 15px;
+    max-width: 300px;
+    padding-left: 0;
+    /* Resetea el padding por defecto */
+}
+
+.lista-acceso li {
+    margin-bottom: 8px;
+    position: relative;
+    padding-left: 18px;
+}
+
+.lista-acceso li::before {
+    content: "•";
+    color: #6c5ce7;
+    /* Color principal para la viñeta */
+    position: absolute;
+    left: 0;
+    font-weight: bold;
+    font-size: 1.2em;
+}
+
+
+/* Viñetas rojas para la tarjeta de admin */
+
+.tarjeta-acceso.admin .lista-acceso li::before {
+    color: #e74c3c;
+}
+
+.btn-acceso {
+    display: inline-block;
+    padding: 12px 30px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    margin-top: auto;
+    /* Empuja el botón al fondo de la tarjeta */
+}
+
+.btn-acceso.usuario {
+    background-color: #6c5ce7;
+    color: white;
+}
+
+.btn-acceso.usuario:hover {
+    background-color: #5b4dd4;
+    transform: scale(1.05);
+}
+
+.btn-acceso.admin {
+    background-color: #e74c3c;
+    color: white;
+}
+
+.btn-acceso.admin:hover {
+    background-color: #c0392b;
+    transform: scale(1.05);
+}
+
+
+/* === FOOTER === */
+
+.footer {
+    text-align: center;
+    background-color: #6c5ce7;
+    color: white;
+    padding: 25px 15px;
+    margin-top: auto;
+    /* Se asegura que el footer esté al final */
+    font-size: 14px;
+}
+
+.footer p {
+    margin: 5px 0;
+}
+
+
+/* === RESPONSIVE === */
+
+@media (max-width: 768px) {
+    .seccion-hero h1 {
+        font-size: 32px;
+    }
+    .seccion-hero .subtitulo {
+        font-size: 16px;
+    }
+    .tarjeta-acceso {
+        padding: 30px 20px;
+    }
+    .btn-acceso {
+        padding: 10px 25px;
+        font-size: 15px;
+    }
+    .nav-contenido {
+        flex-direction: column;
+        gap: 15px;
+    }
+    .contenedor-principal {
+        margin-top: -30px;
+        /* Menos superposición en móvil */
+    }
+}

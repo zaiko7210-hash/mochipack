@@ -1,0 +1,171 @@
+/* ======== Estilos globales ======== */
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    background-color: #f7f7f7;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+
+/* ======== Contenedor principal ======== */
+
+.contenedor-auth {
+    width: 100%;
+    max-width: 380px;
+    padding: 20px;
+}
+
+
+/* ======== Caja del formulario ======== */
+
+.caja-auth {
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    padding: 35px 25px;
+    text-align: center;
+    border-top: 6px solid #004aad;
+}
+
+
+/* ======== Logo y título ======== */
+
+.logo-auth {
+    font-size: 2em;
+    font-weight: bold;
+    color: #004aad;
+    margin-bottom: 10px;
+}
+
+.caja-auth h2 {
+    font-weight: 600;
+    color: #222;
+    margin-bottom: 25px;
+}
+
+
+/* ======== Formulario ======== */
+
+.grupo-formulario {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.grupo-formulario label {
+    display: block;
+    font-weight: 500;
+    color: #333;
+    margin-bottom: 6px;
+}
+
+.grupo-formulario input {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 0.95em;
+    transition: all 0.3s ease;
+}
+
+.grupo-formulario input:focus {
+    border-color: #004aad;
+    outline: none;
+    box-shadow: 0 0 4px rgba(0, 74, 173, 0.3);
+}
+
+
+/* ======== Botón ======== */
+
+.boton-auth {
+    width: 100%;
+    background-color: #004aad;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    font-size: 1em;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.boton-auth:hover {
+    background-color: #007bff;
+}
+
+
+/* ======== Enlace de registro ======== */
+
+.enlace-auth {
+    margin-top: 15px;
+    font-size: 0.9em;
+    color: #555;
+}
+
+.enlace-auth a {
+    color: #004aad;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.enlace-auth a:hover {
+    text-decoration: underline;
+}
+
+
+/* ======== Mensaje de error ======== */
+
+.mensaje-error {
+    background-color: #ffe6e6;
+    color: #b30000;
+    border: 1px solid #ffcccc;
+    padding: 10px;
+    border-radius: 6px;
+    font-size: 0.9em;
+    margin-bottom: 15px;
+}
+
+
+/* ======== Efecto de transición suave ======== */
+
+input,
+button,
+a {
+    transition: all 0.25s ease;
+}
+
+
+/* ======== Responsivo ======== */
+
+@media (max-width: 480px) {
+    .caja-auth {
+        padding: 25px 20px;
+    }
+    .logo-auth {
+        font-size: 1.6em;
+    }
+    .caja-auth h2 {
+        font-size: 1.2em;
+    }
+}
+
+.volver-inicio {
+    margin-top: 15px;
+    font-size: 0.9em;
+    color: #555;
+}
+
+.volver-inicio a {
+    color: #004aad;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.volver-inicio a:hover {
+    text-decoration: underline;
+}

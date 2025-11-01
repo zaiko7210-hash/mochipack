@@ -1,0 +1,274 @@
+header {
+    background-color: #004aad;
+    color: white;
+    padding: 15px 25px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.contenido-encabezado {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.8em;
+    font-weight: bold;
+}
+
+.derecha-encabezado {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.bienvenida-usuario {
+    font-weight: 500;
+}
+
+.enlace-ordenes, 
+.boton-salir {
+    color: white;
+    text-decoration: none;
+    background-color: #0066ff;
+    padding: 8px 12px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.enlace-ordenes:hover,
+.boton-salir:hover {
+    background-color: #0052cc;
+}
+
+.icono-carrito {
+    cursor: pointer;
+    background-color: #0066ff;
+    padding: 8px 12px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.icono-carrito:hover {
+    background-color: #0052cc;
+}
+
+.contador-carrito {
+    background-color: #ff3b3b;
+    color: white;
+    padding: 2px 6px;
+    border-radius: 50%;
+    font-size: 0.8em;
+    margin-left: 5px;
+}
+
+/* ======== Página de Historial de Compras ======== */
+.titulo-pagina {
+    font-size: 1.8em;
+    color: #004aad;
+    margin-top: 30px;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+/* ======== Contenedor cuando no hay órdenes ======== */
+.ordenes-vacias {
+    text-align: center;
+    background-color: white;
+    border-radius: 10px;
+    padding: 40px 25px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    max-width: 500px;
+    margin: 60px auto;
+}
+
+.ordenes-vacias p {
+    font-size: 1.1em;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+.volver-tienda {
+    display: inline-block;
+    background-color: #004aad;
+    color: white;
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    transition: 0.3s;
+    font-weight: 500;
+}
+
+.volver-tienda:hover {
+    background-color: #007bff;
+}
+
+/* ======== Lista de órdenes ======== */
+.lista-ordenes {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    margin-bottom: 40px;
+}
+
+.tarjeta-orden {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    padding: 18px 20px;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.3s;
+}
+
+.tarjeta-orden:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+/* ======== Encabezado de cada orden ======== */
+.encabezado-orden {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #f0f0f0;
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+}
+
+.encabezado-orden h3 {
+    color: #004aad;
+    margin: 0;
+    font-size: 1.1em;
+}
+
+.fecha-orden {
+    font-size: 0.85em;
+    color: #777;
+    margin-top: 4px;
+}
+
+/* ======== Estado de orden ======== */
+.estado-orden {
+    font-size: 0.9em;
+    font-weight: 600;
+    padding: 6px 12px;
+    border-radius: 20px;
+    text-transform: capitalize;
+}
+
+/* Colores según estado */
+.estado-pendiente {
+    background-color: #fff5d6;
+    color: #b07d00;
+}
+.estado-enviado {
+    background-color: #e6f2ff;
+    color: #004aad;
+}
+.estado-completado {
+    background-color: #d6ffe1;
+    color: #007a33;
+}
+.estado-cancelado {
+    background-color: #ffe0e0;
+    color: #b00000;
+}
+
+/* ======== Información de la orden ======== */
+.info-orden {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.95em;
+    color: #444;
+}
+
+.total-orden {
+    font-weight: bold;
+    color: #004aad;
+}
+
+/* ======== Modal para detalles ======== */
+.modal-orden {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.4);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 1500;
+    transition: 0.3s ease;
+}
+
+.modal-orden.activo {
+    display: flex;
+}
+
+.contenido-modal-orden {
+    background-color: #fff;
+    width: 90%;
+    max-width: 600px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    padding: 25px 30px;
+    animation: aparecerModal 0.3s ease;
+}
+
+@keyframes aparecerModal {
+    from { transform: translateY(-20px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+/* ======== Encabezado del modal ======== */
+.encabezado-modal-orden {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+.encabezado-modal-orden h2 {
+    color: #004aad;
+    margin: 0;
+    font-size: 1.3em;
+}
+
+.cerrar-modal {
+    font-size: 1.8em;
+    color: #666;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.cerrar-modal:hover {
+    color: #004aad;
+}
+
+/* ======== Detalles dentro del modal ======== */
+#detallesOrden {
+    font-size: 0.95em;
+    color: #333;
+    line-height: 1.5;
+}
+
+/* ======== Responsive ======== */
+@media (max-width: 768px) {
+    .tarjeta-orden {
+        padding: 15px;
+    }
+
+    .info-orden {
+        flex-direction: column;
+        gap: 6px;
+        text-align: right;
+    }
+
+    .contenido-modal-orden {
+        width: 95%;
+        padding: 20px;
+    }
+}
